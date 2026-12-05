@@ -3,7 +3,7 @@
 //析构函数
 
 struct Student
-{
+{ 
     int age;
 
     // 构造函数
