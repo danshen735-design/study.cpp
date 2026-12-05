@@ -1,15 +1,15 @@
-//member function 结构体里面的函数
+//member function 缁撴瀯浣撻噷闈㈢殑鍑芥暟
 
 #include<iostream>
 
 struct student
 {
 	int age;
-	void print_age()const    //只读不改
+	void print_age()const    //鍙涓嶆敼
     {
 		std::cout << age << '\n';
 	}
-	void change_age(int a)    //可读可改
+	void change_age(int a)    //鍙鍙敼
 	{
 		age = a;
 		
