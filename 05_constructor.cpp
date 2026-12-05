@@ -2,7 +2,7 @@
 
 //构造函数 constructor
 
-/*
+/* 
 1.不含参数的构造函数
 
 struct Student
