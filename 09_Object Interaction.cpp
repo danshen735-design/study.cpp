@@ -4,7 +4,7 @@
 // 角色 1：ATM 机
 class ATM
 {
-private:
+private: 
     int cash_pool = 10000; // ATM 机里的现金池（私有，外面不能随便拿）
 
 public:
