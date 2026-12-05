@@ -1,5 +1,5 @@
 /*   
-void func()
+void func() 
 {
     int* p = new int(10);
 
