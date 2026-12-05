@@ -3,7 +3,7 @@
 struct Student
 {
 private: //  下面是私有禁区，外面绝对不能直接碰 
-    int age = 0;
+    int age = 0; 
 
 public:  //  下面是公开窗口，对外提供安全的操作接口
     // 1. 只读接口（Getter）
