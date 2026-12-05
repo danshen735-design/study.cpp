@@ -1,6 +1,6 @@
 #include<iostream>
 #include<vector>
-#include<algorithm>
+#include<algorithm> 
 int main()
 {
 	std::vector<int>data;//创建一个动态数组data,但此时没有元素
