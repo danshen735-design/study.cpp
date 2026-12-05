@@ -3,7 +3,7 @@
 #include<iostream>
 
 struct student
-{
+{ 
 	int age;
 	void print_age()const    //只读不改
     {
